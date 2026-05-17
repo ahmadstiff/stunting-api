@@ -1,0 +1,43 @@
+{
+  "model_name": "Random Forest",
+  "model_file": "best_model_random_forest.joblib",
+  "task": "Binary Classification - Stunting Detection",
+  "features": [
+    {
+      "name": "Jenis Kelamin",
+      "api_field": "jenis_kelamin",
+      "type": "categorical",
+      "encoding": {
+        "laki-laki": 0,
+        "perempuan": 1
+      },
+      "description": "Jenis kelamin balita"
+    },
+    {
+      "name": "Umur (bulan)",
+      "api_field": "umur_bulan",
+      "type": "numerical",
+      "description": "Usia balita dalam bulan (0-60)"
+    },
+    {
+      "name": "Tinggi Badan (cm)",
+      "api_field": "tinggi_badan_cm",
+      "type": "numerical",
+      "description": "Tinggi badan balita dalam cm"
+    }
+  ],
+  "feature_order": [
+    "Jenis Kelamin",
+    "Umur (bulan)",
+    "Tinggi Badan (cm)"
+  ],
+  "classes": {
+    "0": "Tidak Stunting",
+    "1": "Stunting"
+  },
+  "metrics": {
+    "accuracy": 0.9972,
+    "f1_score": 0.9972,
+    "roc_auc": 0.9999
+  }
+}
